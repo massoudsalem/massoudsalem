@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1116" width="760" height="1116" role="img" aria-labelledby="scene-title scene-desc">
+  <title id="scene-title">Pixel-route trainer profile — Mohammad Massoud Salem</title>
+  <desc id="scene-desc">A cohesive 16-bit pixel-art Pokémon overworld for Mohammad Massoud Salem connecting Pixel Town, Dev District, Canvas Grove, API River, Kernel Pass, and the AI / ML Lab, built from Kenney Tiny Town tiles and Ruby/Sapphire Pokémon sprites. Includes an animated trainer patrolling the road, Venusaur, Charizard, Pikachu, Charmander, Charmeleon, Squirtle, and Wartortle, plus a Trainer Card, Status HUD, Field Note dialogue box, and Quest Log. Pure CSS animation with reduced-motion support; no JavaScript.</desc>
+  <defs>
+    <pattern id="grass-tile" width="32" height="32" patternUnits="userSpaceOnUse">
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFi9h9ZaVWhMZpfk5vCQAAADJJREFUCNdjWAUEDAuaYMTSaUBiVRaIAEmsWpYFJFbCuUjEgiaGmSBi2aql00BiWWAJAFxUKK1jXEsRAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/>
+    </pattern>
+    <pattern id="water-tile" width="32" height="24" patternUnits="userSpaceOnUse">
+      <rect width="32" height="24" fill="#2e9ec4"/>
+      <rect x="2" y="4" width="10" height="2" fill="#7ee0ea"/>
+      <rect x="4" y="6" width="6" height="2" fill="#4db8d8"/>
+      <rect x="18" y="15" width="10" height="2" fill="#6ad4e4"/>
+      <rect x="20" y="17" width="6" height="2" fill="#2c8eb5"/>
+    </pattern>
+    <clipPath id="map-clip"><rect x="28" y="120" width="704" height="608" rx="8"/></clipPath>
+<g id="c0006"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFAAAASldzi5u0wMvcPyYxWmmIUnxJ+QAAAAF0Uk5TAEDm2GYAAAA8SURBVAjXY2BwgQAGFhjDxdkYDBhcjOEMJTBAZriGggCIoRQaqgphBIpCRELhDJgaURgjFKY4FEkEiQEAUuAgCb9gxRsAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0007"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFi5u0PyYxwMvcWmmITMra2gAAABhJREFUCNdjCAUCBjCxCgggBAL8BwKSCAAFSi/RKiBdOwAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0010"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAWmmIi5u0wMvcPyYxW0EJwgAAAAF0Uk5TAEDm2GYAAAA1SURBVAjXY2BwgQAGFhjDxdkYDBhcjOEMJTBAZjgKggCIoQhjCKIzYAYaYxioBDNHCMaAAgDJ4xe++GnQPQAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0018"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFwMvcPyYxWmmItUZYWgAAABBJREFUCNdjCMhatYqBegQAGSsg4cgHOawAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0020"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFwMvcPyYxWmmItUZYWgAAABBJREFUCNdjWLVqJSsD9QgAFRsgIYwtm8IAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0030"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFSldzi5u0wMvcPyYxWmmI/Vm31gAAACpJREFUCNdjMFYycQEBBrIZIkCaBSzCgiZlDAZABgQgMQQhgMHYEcaAAgC9yxjYVoUcBwAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0031"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAADFJREFUOI1jjMrs+M9AAWCiRPOoAaMGwACjvZohRSmR8cDpOwOblFlOX7hBkQEDH4gAcFULbIReGHEAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0032"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFSldzi5u0wMvcPyYxWmmI/Vm31gAAADJJREFUCNdjcAEBZyVjBgIMBlSGCANMisFRBCoFZ0CkjMEAyFCCACSGIATAGCIwxcbGAKMHGEuLZa0aAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0058"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFl2laUmB8i5u0PyYxwMvcJHs6RAAAAEVJREFUCNdjYIADFzBgYGCBMBwYXJyNgcDEhcHFGAxADCElJUUwQ1FQUAjCcHHBzXAUQlcMFlGCqFECMUBSIIYSEBgrAQBZ7hbCOdIcrwAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="c0073"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFwMvci5u0UmB8Y8xfYQAAAClJREFUCNdjWLpq1UqGBatWrWJIABMrw5YyLEAllsKJBdgIkDYwATIKAOGmJe8T4l7+AAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0048"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFwMvci5u0PyYxWmmIJXX2cQAAAEVJREFUCNdjWAUEDGBiAQMQLA0NDWVY////f4al/7+XA4m/3xmWgFiL///5DJFYezccqKQWSKy9EyzCsN6e/zBUx9XycgCAeSoLkrDq7gAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0049"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFPyYxwMvci5u0WmmIP+JYJAAAAEBJREFUCNdjYICDUCBgWAUEDP+BgGHVq927gcS+3wyZt6p3M1z/+vc7ROLdu9WrGN7vAxLv3i7PZLhfH38doQMArjgrPQV00k4AAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0050"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFwMvcPyYxi5u0WmmIFKu6DAAAAEpJREFUCNdjCAUCBjABBKwMq1atWsrw////rwyrXu3eCiT2fWXQOGW9leHwhz9fIRLv3q1eyvB+H5B492axKsN5e/6jUB3/f28FAOsEKv73gsjjAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0051"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFwMvci5u0WmmIPyYxTNX3OQAAAEZJREFUCNdj+A8EDGACDML//7/KsP7//18M+QwM3xjyRUOAhFrKNwZ9yRmfGNYzMAAlQkOBYkuBhH5YFFAsNPQXwyogABMAFiMlSQ4g544AAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0055"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABVQTFRF/LyP8oRiWmmIwMvci5u0w0s1PyYxl40NwQAAAFJJREFUCNc9ikERwDAIBPkgIQbSKGijgN7UAQ46+JcQIEz2tTe3ZAUdeQrCF/sH6X6UmsVhzWUCb8otEsI2x7iMPc4mYjjZ9C1sEPRs8lLS4sgCrXEksFPGQxYAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0102"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAWmmIi5u0wMvcPyYxW0EJwgAAAAF0Uk5TAEDm2GYAAAA+SURBVAjXY2BxAQMHBhcoYHAxdjEGIhBD0BiIgAwlQSUgAjKANJAFkgIxwGqcjY1NsDMEQcYJ4jdQCQwQDAB1oRlwaZH43AAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0120"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmIi5u0PyYxwMvcusDPFwAAAD1JREFUCNdjWL///3+GpSBiAYhYDyeQxLb//wsUq4eJrVq1imH969evGdYfPnyYYamjoyPD0tDQUIaFQAIAH6gvJUw8oBMAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0121"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmIPyYxi5u0wMvcix6DagAAACxJREFUCNdj+A8EDNiI32DWeyDx+j+MAEuEAgHDdSBgOAwEDE1AwLAKCMAEAF9NNrHIf777AAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0122"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmIi5u0PyYxwMvcusDPFwAAAEJJREFUCNdj+P+/7hfD////okAEF5CI+wUhvseDxGLrgGJ/IUqg6latWsXF8Pr1618Mhw8f/sXg6OgYxRAaGgomvAC8jiyW3tNDagAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0002"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRF////44YoZaVW/b5ThMZpiQPwCAAAAEpJREFUCNdNjdEJQCEMAwNvBFfoAApOELP/TKY+UfPTg4QrtAON7hMBlWagMOrXV3WApcUzTmBsOJ6M6x/sWpCKC6Qf2AXFO7ZrAoI2Hifwpi13AAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0043"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFZaVWwMvchMZpm2LDeQAAAEhJREFUCNdjWAUEDKtmgYiVkUCCM2IVwzLOyCyGVSs4kxiWpkatAhKRURBigSqQmJm1gothZYLqLIZVC1SBOhIUgITWMiABBAAKFR+x5SMovgAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0003"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFAAAA44Yo/b5TPyYxPSBMUwAAAAF0Uk5TAEDm2GYAAABCSURBVAjXY2AAA/4PQML+D5Cw2wMk/u1nYGD+tR5I3FoPZh1gYH6VDSJWQwn+l9kfGPhXZv1h4F+1qgZIzAKzPgAAndIcUDD3gNkAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0004"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFAAAAR59KhMZpPyYxgawHvQAAAAF0Uk5TAEDm2GYAAABBSURBVAjXY2BgPsDAwMD/AUjY/wESdnuAxL/9DAzMv9YDiVsg4uf6AwzMr1aDiGwoi//V6g8M/KtW/QERNXDWBwDj6h2kkfzYkQAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0015"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFAAAAvWxK6qVs/b5T44YoPyYxlpNTPgAAAAF0Uk5TAEDm2GYAAABNSURBVAjXY2ANNQaC0AAG1hBjYxdnVzDD2RnKgIiEhoDUgBgmzsbGJmARFyAAq8FghIIYQAMZQoGs0FAGBqBQoChIAMgKUgXTWBgQAABTZxlvP++e9wAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0016"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFAAAAvWxK6qVshMZpR59KPyYxx2fPCgAAAAF0Uk5TAEDm2GYAAABMSURBVAjXY2ANNXExNg4NYGANMTExNnYFM1ygDGNjMCMUzjBxNjY2AYu4AAFYDQYjFMQAGsgQCmSFhjIwAIUCRUECQFaQKpjGwoAAADEaGSPbFoGXAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0017"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFAAAAhMZpR59KPyYxpCIyrAAAAAF0Uk5TAEDm2GYAAABDSURBVAjXY2CAA/4/QML+P5D4G3+AgeFr9P8PDN9W///D8Ov113qG/6+fxjPYv341n4H59ev1IOI/iPgDJA4gzGAAAIygHl4nfpDxAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0029"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABVQTFRFAAAA/3BtvWxK6qVs////6EU3PyYxJrjr2gAAAAF0Uk5TAEDm2GYAAABOSURBVAjXY2DABGlpaWCaDchIAAukhoaBhdJEQwIhjNDQULCyNJdQV7AyICM0LRWoDCwl6ghkpCmlATlpQHOMIQwGECNJDWp6slkCpt0A808Zk5WzH6cAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0025"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAB1JREFUOI1jfLU05z8DBYCJEs2jBowaMGrAYDIAAFXwAxr14JwoAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0052"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRF/LyPi5u0wMvc8oRiPyYxw0s1wzQn5gAAAE1JREFUCNdNisEJwDAMAwXFA3SFThAw3sADGIT3X6UCpzT3EMch5Aa/PAPyHpA9IF0bESNsyfqKSartOJP0cFeJLWS5XUvFGl3n2XURL66zH2wErFWhAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0053"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFi5u0wMvc/LyPPyYx8oRiw0s1cJkRogAAAEtJREFUCNdlzMENwDAIQ1Gv0BWqMEE3iMwCyOy/SomC0kPfyUJf4Gk442o4soEUveyhdIwZtHUJyzsj7YtV6CSq6yFVPSaqW7X9P7/I1h9LIE8MhQAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0054"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFi5u0wMvc/LyP8oRiPyYxw0s1vW2HtgAAAE5JREFUCNdVjMEJwDAMA71CV2jIAhXewBPYaP9VqiamtPfxIQ5bNPbKsQlrwrgJAwru3lJaxpWYz5KTJ5OfuAQcEnpLleqhmKv+fdbRnxsi7B9BvLi6jgAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0060"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFvWxKdjs2wMvcPyYxi5u0WmmItKhpBgAAAEpJREFUCNeNjMENwDAIA71CV6jEBGxQwQKRvf8qBZL+69fJOh08GEkl/FlhmQWmW0sG1x6cLKlBeYAse562Bz65g9P5U449OK7ZC/WYIdkPuw4JAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0061"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFdjs2wMvci5u0WmmIFZZH8AAAAEVJREFUCNdjWPVq32+GzFvVuxmuf/37neE/EDC8e7d6FcP7fUDi3dvlmQz36+OvQyT+v9q9G0gAdfwH6fgP17EKCBhAAAAvtDHNLxvW/QAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0062"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFvWxKdjs2wMvcPyYxi5u0WmmItKhpBgAAAFFJREFUCNdVjEENwDAMA0NhFKoWQRhMDoEo5k9lXtPH5tfJOp0BJItu8xZEuOUSpB723EpDQMA4UJVYUzIXB/MjA1LezoYuyz3l8S+j53btmT8vsyIrzjl1BwAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0072"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFdjs2PyYx6qVsvWxKvJJmTgAAAChJREFUCNdjiNr//z9DlD2c2A8n7PnhYr/2Qwn7D/ZQsVerVkEJFL0Ala4qKs6ow5wAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0073"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFdjs26qVsvWxK/+ENAwAAACNJREFUCNdjWAUEDGBigRaIUIBxV4XBCSa4GJwIBQIIgSoBAOj3JWsnI7CIAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0075"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFdjs2PyYx6qVsvWxKvJJmTgAAAC5JREFUCNdj+P//31KG////wIjV/2AEM0zsjz2I+8EORNhAxVatWg0lkPQCjQIAPDI0AgHJoC8AAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0079"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmIPyYxwMvci5u0rR2//QAAAC5JREFUCNdj+P//31KG////wIjV/2AEM0zsjz2I+8EORNhAxVatWg0lkPQCjQIAPDI0AgHJoC8AAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0063"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABVQTFRF6qVsdjs2vWxKPyYxwMvcWmmIi5u0O5CCXQAAAG5JREFUCNcdyMERgzAMRNFNB4GhAdyCMA0guwEj3T3Y238JEfmnNx+kP9ltoo5bZM6JuzSRwwrM5LjEDN6EKnnC5KTGQgyvsdBOso4rQKcOzfDpfVMtAa67jgB7Stt7+AU+LzqirYBrivaKJf1bfl4JIMMMx2JlAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0067"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABVQTFRFwMvcWmmIi5u0PyYx/LyPw0s18oRiT1V7eAAAAG5JREFUCNcdyMERgzAMRNFNB4GhAdyCMA0guwEj3T3Y238JEfmnNx+kP9ltoo5bZM6JuzSRwwrM5LjEDN6EKnnC5KTGQgyvsdBOso4rQKcOzfDpfVMtAa67jgB7Stt7+AU+LzqirYBrivaKJf1bfl4JIMMMx2JlAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0076"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmIPyYxwMvci5u0rR2//QAAAChJREFUCNdjiNr//z9DlD2c2A8n7PnhYr/2Qwn7D/ZQsVerVkEJFL0Ala4qKs6ow5wAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0080"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAdjs26qVsvWxKPyYxWHQ6vwAAAAF0Uk5TAEDm2GYAAAAvSURBVAjXY2DAAlhcXBzADBcggDCUlBAMsBiCYWxspKSExhA2NkZjwBUjGNisBgCrkw2xr653XgAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0081"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAADJJREFUOI1j/P//PwMlgIki3cPDAEZ7NUOKQpFyF7xamjOwLmC5fPweRQYMh1gY+pkJACk0DrTrDpO/AAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0083"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAdjs26qVsvWxKPyYxWHQ6vwAAAAF0Uk5TAEDm2GYAAABMSURBVAjXY2BAAi4uUAoEGBhYXFycVFxcHBhYnJSUjZRUwAwgADGcjYHABMQwNBQUNkEVERRGFXFxcRQBmQM02dkEYgmLM1AChQEBABzPEe8EXSXBAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0084"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRF6qVsi5u0wMvcdjs2PyYxvWxKfp3NJAAAAENJREFUCNdjCIUChlAXMAhlCIEwXBlCnEESJkCGqzEQhIAYRspGyhCGahAaw1A0UBgrgwWi3YGBBWKgA8IKuKUwZwAAmAchvaQtiHkAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0085"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFi5u0djs2vWxKPyYx6qVsqdCZjgAAAD9JREFUCNdjUIICBiUXMFBiUIEwnBhcnI2BwMSFwcUYDEAMISUlRTBDUVBQiCCDAYNhDGYoQdQoITNAjjBWAgCmlRXarH22BQAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0088"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFwMvcdjs2vWxKi5u0PyYx85lMdgAAAENJREFUCNdjMIYCBmMXMDBmMIEwnBlMHJWAQATIcBIEAhUQQ4BRgBHCYFJAYwgbKRtiZbBAtDswsEAMdEBYAbcU5gwAiw4XULDSmQgAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0089"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFvWxKi5u0djs2PyYxwMvcKfco4QAAAD9JREFUCNdjEIQCBkEXMBBkEIEwHBlcnI2BwMSFwcUYDEAMBQYGJjCDSUlJgSBDEINhDGYIQtQIIjMYgMBYEAA1EhRkBG0FBQAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0096"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAWmmIi5u0PyYxwMvcwCcfDAAAAAF0Uk5TAEDm2GYAAABMSURBVAjXTcrRCYBADAPQgBPc4QKWbtAuoGb/mbxcKZj8PNICUcHRiHx3EbxPdeGaKsIqiNFgUhGM9AVLe1zLSBZ+P14wLV4/fdr4ALuuGbY/O1EMAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0098"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAWmmIi5u0PyYxwMvcwCcfDAAAAAF0Uk5TAEDm2GYAAABESURBVAjXYzCGAAYGKMOAwdkEDI0ZHEVA0MWYQVEIBIEMJQiAMQSNGVxAwNkFjeHkrARmOLk4o6tRQjCUYFKCMF0uxgAckBsXbILL3gAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0064"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFi5u0WmmI/LyPPyYx8oRiw0s1ezkNMAAAAEpJREFUCNeNjMENwDAIA71CV6jEBGxQwQKRvf8qBZL+69fJOh08GEkl/FlhmQWmW0sG1x6cLKlBeYAse562Bz65g9P5U449OK7ZC/WYIdkPuw4JAAAAAElFTkSuQmCC" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0065"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAxQTFRFWmmI/LyP8oRiw0s16e/m8gAAAEVJREFUCNdjWPVq32+GzFvVuxmuf/37neE/EDC8e7d6FcP7fUDi3dvlmQz36+OvQyT+v9q9G0gAdfwH6fgP17EKCBhAAAAvtDHNLxvW/QAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0066"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAABJQTFRFi5u0WmmI/LyPPyYx8oRiw0s1ezkNMAAAAFFJREFUCNdVjEENwDAMA0NhFKoWQRhMDoEo5k9lXtPH5tfJOp0BJItu8xZEuOUSpB723EpDQMA4UJVYUzIXB/MjA1LezoYuyz3l8S+j53btmT8vsyIrzjl1BwAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0103"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAB5QTFRFAAAAUmB8djs2i5u06qVsWmmIvWxKJitEwMvcPyYx7W5AMgAAAAF0Uk5TAEDm2GYAAABESURBVAjXY+CcCQYTGGZCAcPMZmMgsAAyWkOBIAKZ0e5SXu5SgcJIc3FJgzDUkqCM8vI0QlJKQABiWHQAQTOQIQgGMwGEPjgNVWt6+AAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0111"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAUmB8wMvci5u0JitEqzeITQAAAAF0Uk5TAEDm2GYAAABaSURBVAjXJczRFcAgCANAVvDhBNEF2jhAtdl/pkabHw4Qo5yQQTLBoQ26HshBlHSrCwFq9TS8B3I/HguQahSjT3VPJrQO3vpD78ibLVK+25Om87PPjWdjGOF8sZAYkVUlPCsAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0112"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAUmB8wMvci5u0JitEqzeITQAAAAF0Uk5TAEDm2GYAAABaSURBVAjXJczRDYAwEALQ+3CBxk6AXeCKC9hj/5nEytcLIQTZdkLFE0iGLNKAnI3TqGxGriHC4wS8i0cChrHUl9GMIfTdDD23MXll3fqbojK0nzU/HAbji1Ev5K4ZPaNpbvUAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0126"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAgMAAABinRfyAAAABGdBTUEAALGPC/xhBQAAAAlQTFRFwMvcUmB8i5u0Ok/JaAAAAC5JREFUCNdjCAUChlVLQ6OgxLJVsxjAYpyrljEwrATyIQRYLDSMYSqQWDUVpzoArEYe3Z77avAAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0123"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAUmB8wMvci5u0JitEqzeITQAAAAF0Uk5TAEDm2GYAAAAgSURBVAjXYzBxUnJhAAF8DEdBKMPFGMIwxmDApSgzEAAKIA4MroLqogAAAABJRU5ErkJggg==" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+<g id="t0124"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAABGdBTUEAALGPC/xhBQAAAA9QTFRFAAAAUmB8wMvci5u0JitEqzeITQAAAAF0Uk5TAEDm2GYAAAAhSURBVAjXY2AAAhclFWcGQgxBESjD2AXOMMZgEDYHv4EApycNhWv3BLEAAAAASUVORK5CYII=" width="32" height="32" image-rendering="pixelated" aria-hidden="true"/></g>
+    <g id="tree-pine"><use href="#t0004"/><use href="#t0016" transform="translate(0 28)"/></g>
+    <g id="tree-autumn"><use href="#t0003"/><use href="#t0015" transform="translate(0 28)"/></g>
+<g id="pk-venusaur"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEX////4+Pj46FCY8IiA6MDYyDBYyJBoyED4gHBAoBggkFi4aDDYQEAQUCCAMAAQEBDASF6UAAAAAXRSTlMAQObYZgAAA5dJREFUeNrtl92u6yoMhFdooMVhPO//tsc2P2qatmdpS+fq7KmIAvF8GgM3/fmr/1jHoa4/dh8p5YfJMH/ifzxLf+8L2Ysuc06PB31FleS/2btHVVtr059za1Q1kEn5zZ7Syty61DnNAO0xPyo/dp1j06LQnKlpit8juf9J/LhrOTIHoKkmAx42kuroZ+L5HrCKInQ6sh6qNvKR2iT4yba3AG1NF8EMkZ+udCQNQCjnZjO+A+gENJPSlBPtl/1d22JY4VuAl+TUu4+JpbfwNsw9Fxf+Cgh/TllVe4ow0dVc63qEPmxCzuaeGpU2RrSQ6vJfAX0bU56b5eLw58XVAbiqN5lSFMejtWhgXsI0LgiX/5oh9mHGbaRSOW9hdrTj9JvfC87+RTB/7gX8CtA2/TpEziX9BSCevX09eBwRgbFk0k+AkNetk1bwoMZQwlcnn+7/iBjHljMr9Tgsg/dQF4DUny8CoLoAoPkJutQXm3511wrcUSvpxQSqrRDVBQeokgA++m+uewVAVzjvrEPq9g7Dp/jm9xD1HmXmNqHaPGZORAyS1/TVA9ij3uPXi+83A3QC7WcS1ADzbXx73rs/tqN3NHmzF/jgBQDAy7vQCZHJiBIEhnn1hncR4PWIxivGltosfBRUdDtic3jx32EIK6d/pcA7khHJAQLMLozJSwDAGAGoNoS3HsLcHegAVDitQ08AAQTml7hH5jeAB7JIgyBA2XcgZleC7PsuAETIGEXgp9rLxfzF7AVCwHN6UJ78piJTaHspEeBeRwPhZxMKfNm/nANMQvEHHj4BrIxE+F1sD4l8t1uMMyAIXQLGu3D0I6UL3pmIeHqSrx0shCBmpcxI8dYxIvSIYTsDiiwACnaJyVKYR39yJWAARlRsDjgR/BVwwCJcAUVGB2VriF2fhIBjWwCvvUQomACUjQGw6QKAbZMJcMJrBPNJd8AAmxGfEwBbAKQD3hEmIM5A5Owvspl2s2ElKGcCIIIFGCpP6qe4AOUFUDbZhN2yCOUiwWqhyIkg5LZzn2WlBEDOdmD5o4NzDyQdMHJC5iFguMlNNbwMQHy4XKdx4ZyADSsASKgOPyiuTj0DgtkBEJKtgSQgzbX8+AoIv8BUhO3RZXZgi/huWQR5AZRt+GWHl23ShoAy7CFsiJRCOft9XTb4MdIJz3dZQK7CHQKrtrpngtBlN46uWAGngJdC9MKfi8TWf36jq3vx/3//bv8B2G1YiipiqQUAAAAASUVORK5CYII=" width="128" height="128" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-charizard"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEUAAAD44Jj40GjMzMz4wGD4oFj4kEAoqLjYYCDoUEAgeJDAMCCZMwAYQGgQEBD4+Pip0z3yAAAAAXRSTlMAQObYZgAAA1JJREFUeNq9lt0amzgMRFkwziQMw/u/7VrCQlkoSdv92iG+cXxOJJS/4Y8F/J98OQkA/ArPUnjd4c/ztei6V8Gfa552Vlcr8N0Ag2vwv2YAA66AftzYB8MOA5CEWwF5a2DQ67oqBPS8C+y5O77TIaB3VEqp7HHBSvCmPa1HRLKg2jBJmAYtcsFab9pT8mQphayo2raNfm8khQC8K+DVYnzxNIybHhsM537IBIR+KHDeDUIprG+B+hkTZA9XPgSJxmizyujhIjD+KoClG9j5mMOVT8NEwBZAwsIQeKAvgnWTtJFq6QZ9EsD4TK+SEpeFqvCIOAmWmwKyS3F5LkoBnU7BchI82pWCnU8Bvgoeu2F9peDZBKzGtkgdf+2C7AHORwV24E1AVhAeBb+C1xn0Coz3IyBF4wHFKMOAXXDu4BEd2EWAG9lWhdCjnX9FBxeBd+C8hQWk8XYgBa8uWPwmpuDhcT4N/XPEWqMHE/QGLMkfgsebQRY/0Q2yJ6yANKRATd/nIIsZCIBngfFXwcN3bQ7rOnik3UDju4HrEG8CM8zNEIK+2fjhiExAEiHwcpwPwRyC2IyXD0PQIVAKliaYWw0puEaJp0CNoBtcMC8uuP2tYfKWfSjbpMFff2yXlQDe8qXUSqQAGliK/A6M47h8ErB2AVjRQ4gsELvg+UFANLS/GXGEnEpvZW78cxzn/whACzpfaQsuGC2AuBFA3TQsu8AHedDFU0EaCwb/z54RatJewdL4p/FZ8k57VHsBaml8GGTe+EYzfkm8HnTceFY6QL0JKKkz9Xnia4RRgOPEpM6PApRT4vDGV+cBIwkXmALYJukQMHgGHwIPoRZC6IUAkDZFA03gvGSETrwTpobYq3d61nbwMyGjLcmnoJIEoOoBARPMo+OWGQSQfAoyzodhnjU3wRGiG0QDU4CK5I+BwgzJeweQ4br+g639MkGxHIJxTt5hcTgHwMGDKQBo/Bx89H6JkGF1QfRjFdgVPDV8MaiaoZYQhCH/63w0xAyyAk/gWcAlPI6iRtAFkj7xqdgdQgoog4cYPwVy+OiwEMnHnCP+EfgWdhw5cNfuXk36xsPp08xDMm36KtgI2iMEGVm+89PEzR8afidq2aa2gv89ia+/lH8BmSpUhjkzWMgAAAAASUVORK5CYII=" width="128" height="128" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-charmander"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAALVBMVEX////4+Pj44JD40Gj4wGCQyNjgqFj4kEDwkAhAoHjYUCDQQAiZMwAYSDAQEBBToDnuAAAAAXRSTlMAQObYZgAAAYZJREFUeNrtlkGO7CAMRAnw43RR7fsf92ODRBYzksls86KW2NST27ZC0svLSxiS+pc4pPNcQalVjIcGSDXBcwM9D+nw+R8ASBHoI4EBHl9uCJr9WrPjIc4QMJz3uPOdgq8JoLF8W/n0qUPw+ewI2hJwCPAPAkBj+WsJWKtM0NFY/uqKdCVD64oTYKj+q/RnlkCB0OKk5YMFlFJ6FcnxNMgD4Rb0vClaGqiSRIfRFvS8SVzgeHxINFjAEjjUEY81wRpojUg3WEoRSnSOLmhpgWKMYYQ38RYnS870lQwOgpW3fAVz9o0EAW4LKOwC6SA2CBfcDBSxClSo4UFgCCaqJeesep5wdNsg2ShlQ8Bqhl8ETAFQ11W0BNwoQYyhoAvGJkm4BMpUKAXFwbwhoBs3KkAITsufXIKgwVFU4WmoGC4IG6ZgGBSrBzG05wBKh/1IGMsQVZzzrdiBQRfsKKiWtFWmKv28/4HjBrXpYleAgweOGaK7mLagGvTj4Y+mRyzZ+9n78vIj/wFmmxrTuo5CegAAAABJRU5ErkJggg==" width="64" height="64" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-charmeleon"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAKlBMVEX////QQAhmZmb4+PiwsLDwkAj40Gj44JjgqFj4sGD4aEjQSCCQIBAQEBD9H/aQAAAAAXRSTlMAQObYZgAAAipJREFUeNrtl8Fy6yAQBLGQHLEz8/+/+1ggQL1SKHLIze044uBuryWsKocPH/4Ikn39yn/5efnhtR1IDKPg+KGw6Sdw8q/L1cvZKyAZNPmVtz/e10aBZlMgNL2wF4AZqeaXf1e3Mzu+AWAYZK0E8pEvrnUwJSsJKlSOo01xlYJxqZv7BUDVj/FgP5swWxSQUvNZCvwunGX1yhW/xj8XWAPJCPQRvHAc7NKqQNctJZwR/Voeh9Fn0PQi/FQAzJCgGCNa4IinGXMA2hjBNSZF1QCLf/qKANTPlJkefdInpwjg+yxSMlS4GmFchE5/T6HBETA++7NdAqOw/AwjjGEPhcIcCHyegAYjMhIzKJAhSBB9PQfwUGi2eAIEUZHM2iLMAT0HGEiL1nXMeoNmz4EoMXjARoC0rs8BQOGRERDvGzVEkZz9dSACiIS+kAsOM+gG+x3nGSY6kL4y71aAo7ZZ/fHoj1NsEMBWGKiU3PfajyhDeqAUDAOho7CCtB54v58KWutm8MCisAocKRmmQCuwiht+PA3/BW6AlkErUCs/Eo54j8Dd7vfuglwOICmeZe+i+R5AagGo+4shXA+Au8NPbQsXf42Cg4S7+TfdbwGFTZgMd4M2AmEXmhl7oAKAYRcVoSbE4e8jOMyozNN3wDZkcarU19scfU+PAKh9Px4YgXEj4i8KJ92W6jww8lcjSDkhja8IvXgq7CNp3t6Kh7QILDnkPX9+fot8+Bv+AfRzMIuYhdxlAAAAAElFTkSuQmCC" width="64" height="64" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-squirtle"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAMFBMVEX////4+Pj44Jiw6Lj40GjMzMyQ0MjgqFjQkFBYqJjQgDi4aABAcGCQIABgKAAQEBArYQa+AAAAAXRSTlMAQObYZgAAAZBJREFUeNrtlsGS6jAMBCH2ym/0Jpn//9u1HFX2RhIfOKUvQIXukm3Kxevh4eFbgJ15HVasM51ACT/grF8s4ZxvB5gocARgwNwIeEcABf7G1AjwCFjhe40CdDuwFguk7wcS7gEfAUBTh3AAcGIAGFI/fJ51cHyX64qEAJRVXvn1MndRwTpC6dOgc9+Qhe621vjnWyGKzvxjxzbm+qmhE2YUPgfA4Sj8f+9NgXu8EvuTE78YDYCGz45762zoWD75GLAMdP8/i4Gs1VutGwY83UIY95Pcul+KRWBZfBkzUHp9YhhG5AA2PrEunbZsDP0zRPpQDBA+6BnwTa8zyAwwjjDGAb1loG6vU2hkbmEuB2peo+BL1ZVAMALMBbRWvXa8RuAUHgFZsTFAd5NLAewFRksGqtY7E2QBUSAFyUPdA67XrYK2HwGg1wwI1woiDMHPhkhx6N48A9cSgWC2Fzym0J1bVeJfQKE34eatKgl5pK01iTPXOgKqw/A15UPHe7tZkECBu0VJ6d9LSM/fzIeH7/ALp3Eckdjwzi8AAAAASUVORK5CYII=" width="64" height="64" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-wartortle"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAALVBMVEX///8QEBBISIBAgMBoqOD4+PiA0PhgKAC4aADAMAD42HC4iDjgqFiQyJjA6MAhk4b2AAAAAXRSTlMAQObYZgAAAihJREFUeNrtl7uy4kAMBX2OpDG+8/j/z92RPHgd7B1jCDahA6qoohtJQMDy5csM4Ye+Nf73QCM+DLSPA+Qngdo6vGHIckAyAvXOEmJ86qId9kK1W4HGoQdiVu8GvLDrjBHMyNtn3/3qIwAgcSMQhZQ80Cy2EOF5hnh+sUPquG9NhVHA+S1izdkII7D99ABlBE7+VYHJURhEOzjPLKHL7PstlYyAivuAdHDs7z7nPxChwX0HtvG0gdgzUOeBDcPfthKBdV3Dt3FCYFZg2qzb7H4pxf1H11YgDuyBVjsyKRhUdPcpQj4IwMoKa1GIBH8PII6HbRt+pnRgpaAH+AyQkwCMjnvIGaJReDzQWNnaePy9QKE44f9kiBdgtq5HIcaYbNEhCfd/egEeZIwAYA+wVS5TcvgdkhIBYyKUGHrF1Hd5+KrSwWpMShWKb/JSoERAafTAg0yR8gB7Ald+FGhURoB6CrSLE0CegUxV3X2VI1Bbmw5AUQ90PccOBKB/A2xtGiBFNQ+/w4RSKCoRCL/ONqAk3QPHB1E80NEIIAKY+B4Qv4AHghEQDxCtTn5NtESjimQPROEIUHbfA5MLJJp0cvhHIFNIOJMFAqhSOhjT551SQl7XOvxpQQRYTiOUAdvcHyAhXpH/7VdguQBLEIXs/qDRz4/lZciSD5vVAZYbQEmWIBPBcguoqlyZ1wUHy5sAdJ/vBpiSxhB416coRd/eABRAAHz/+Xx5gT8WvR3WwAYaugAAAABJRU5ErkJggg==" width="64" height="64" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+<g id="pk-pikachu"><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAJFBMVEX///8QEBDouACAUAD46ADAiAD4+HiwAADgAAD4SEj4+PhmZmZt0h0oAAAAAXRSTlMAQObYZgAAAZVJREFUeNrtl1tuwzAMBL27pJw0979vJYU14kcsAgbafmQ+DcxAomFBnj78U3DVB/468ACu+W8DAFKB4wLQ0skAsdcfFSQDZphWOC38DDAzYuWbWfOTAd8EnFbhxs8HZE/Cz0Aj4U7SXQqf4WfwZpaGGUNn6DnEEiw6Xvo+3oKtAtSrzmI692UWBSPAFnjxa3MUcAL2BF9A38HKp879qi0BPCKwLN9InhfUtAjEFkLwtimOAqJ5s8SI3G7sSyBbcRzA3SpP27t/m0lIYY8DN3Z3rjAClIqLqYAmzNaY53tfS/Xnqlsp4gLe+0V6Bqr/U6Ks4mKgM9+MshCtszzASI9PmSEsqFeIcz0QK+62hRHQNAIkj33F8DKFnd/VdEE7P8xswfcBV9VFpgqyLXQKsHgJQw5HqIQeHE5AJJPHsqS9TzB7LKsU10EgXXA3N6397sI9VRArvtFJQFKu4DGz0ANVgOQUemBN2DlAElwTdhJh63v4eVCRD07AREWDMyiRcL90bZVXMF0J6GKATly9t3/+nj78Dt+kiw5J/NcIJwAAAABJRU5ErkJggg==" width="64" height="64" preserveAspectRatio="xMidYMid meet" image-rendering="pixelated"/></g>
+    <style>
+      text { font-family: "Courier New", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .pixel { shape-rendering: crispEdges; }
+      .panel { fill: #fff6d6; stroke: #202d47; stroke-width: 5px; }
+      .banner-bg { fill: #1e2b45; stroke: #ffe9a3; stroke-width: 2.5px; }
+      .banner-title { font-weight: 900; fill: #fff7d4; letter-spacing: 0.6px; }
+      .banner-sub { font-weight: 700; fill: #8ce8d5; letter-spacing: 0.3px; }
+      .bob, .wing-beat, .encounter-ring, .encounter-spark, .river-bubble { transform-box: fill-box; transform-origin: center; }
+      .grass, .tree-wave { transform-box: fill-box; transform-origin: bottom center; }
+      .trainer-walk, .pikachu-patrol { transform-box: view-box; }
+      @keyframes idle-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      @keyframes wingbeat { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-4px) rotate(1.4deg); } }
+      @keyframes grass-sway { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3.5deg); } }
+      @keyframes tree-sway { 0%,100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+      @keyframes water-drift { 0% { transform: translateX(-8px); } 100% { transform: translateX(18px); } }
+      @keyframes river-bubble { 0%,100% { transform: translateY(0) scale(0.9); opacity: 0.35; } 50% { transform: translateY(-6px) scale(1.1); opacity: 0.78; } }
+      @keyframes cloud-drift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(16px); } }
+      @keyframes route-flow { to { stroke-dashoffset: -64; } }
+      @keyframes encounter-pulse { 0%,100% { transform: scale(0.88); opacity: 0.35; } 50% { transform: scale(1.08); opacity: 0.75; } }
+      @keyframes spark-twinkle { 0%,100% { transform: translateY(0) scale(0.8); opacity: 0.35; } 50% { transform: translateY(-4px) scale(1.15); opacity: 0.95; } }
+      @keyframes cursor-blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @keyframes arrow-bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(3px); } }
+      @keyframes trainer-patrol {
+        0% { transform: translate(0px,0px); } 16% { transform: translate(128px,0px); }
+        34% { transform: translate(128px,-128px); } 50% { transform: translate(256px,-128px); }
+        66% { transform: translate(256px,-224px); } 84% { transform: translate(416px,-224px); }
+        100% { transform: translate(416px,-128px); } }
+      @keyframes gait-left { 0%,100% { transform: translateY(0); } 50% { transform: translateY(2px); } }
+      @keyframes gait-right { 0%,100% { transform: translateY(2px); } 50% { transform: translateY(0); } }
+      @keyframes pikachu-hop { 0%,100% { transform: translate(0px,0px); } 50% { transform: translate(-22px,4px); } }
+      @media (prefers-reduced-motion: no-preference) {
+        .bob { animation: idle-bob 3s ease-in-out infinite; }
+        .bob.late { animation-delay: -1.5s; } .bob.mid { animation-delay: -0.8s; }
+        .wing-beat { animation: wingbeat 2.1s ease-in-out infinite; }
+        .grass { animation: grass-sway 2.8s ease-in-out infinite; } .grass.late { animation-delay: -1.3s; }
+        .tree-wave { animation: tree-sway 6.5s ease-in-out infinite alternate; } .tree-wave.late { animation-delay: -3.2s; }
+        .water-glint { animation: water-drift 6s ease-in-out infinite alternate; }
+        .river-bubble { animation: river-bubble 4.5s ease-in-out infinite; }
+        .cloud-drift { animation: cloud-drift 16s ease-in-out infinite alternate; }
+        .route-thread { animation: route-flow 8s linear infinite; }
+        .encounter-ring { animation: encounter-pulse 3.6s ease-in-out infinite; }
+        .encounter-spark { animation: spark-twinkle 2.6s ease-in-out infinite; }
+        .cursor-blink { animation: cursor-blink 1.1s steps(1,end) infinite; }
+        .arrow-bounce { animation: arrow-bounce 1.2s ease-in-out infinite; }
+        .trainer-walk { animation: trainer-patrol 26s ease-in-out infinite alternate; }
+        .pikachu-patrol { animation: pikachu-hop 7s ease-in-out infinite alternate; }
+        .gait-left { animation: gait-left 0.48s steps(2,end) infinite; }
+        .gait-right { animation: gait-right 0.48s steps(2,end) infinite; }
+      }
+      @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="748" height="1104" rx="18" fill="#131c31" stroke="#f7cf54" stroke-width="8"/>
+  <rect x="18" y="18" width="724" height="1080" rx="11" fill="#d4edb0" stroke="#5ad1cc" stroke-width="4"/>
+
+  <rect x="28" y="26" width="704" height="82" rx="7" fill="#1e2b45" stroke="#f5cb59" stroke-width="3"/>
+  <rect x="42" y="38" width="9" height="9" rx="1" fill="#f16d5d"/>
+  <rect x="55" y="38" width="9" height="9" rx="1" fill="#f5cb59"/>
+  <rect x="68" y="38" width="9" height="9" rx="1" fill="#5dd6b0"/>
+  <text x="42" y="80" fill="#fff6d6" font-size="27" font-weight="900" letter-spacing="1.2">MASSOUD'S DEV WORLD</text>
+  <g transform="translate(658 43)" class="pixel" aria-hidden="true">
+    <rect x="12" y="0" width="20" height="4" fill="#101829"/><rect x="4" y="4" width="36" height="4" fill="#101829"/>
+    <rect x="0" y="8" width="44" height="28" fill="#101829"/><rect x="4" y="36" width="36" height="4" fill="#101829"/>
+    <rect x="12" y="40" width="20" height="4" fill="#101829"/>
+    <rect x="12" y="4" width="20" height="4" fill="#eb5749"/><rect x="8" y="8" width="28" height="12" fill="#eb5749"/>
+    <rect x="4" y="12" width="36" height="8" fill="#eb5749"/><rect x="10" y="8" width="8" height="4" fill="#ff968a"/>
+    <rect x="4" y="24" width="36" height="8" fill="#fff6d6"/><rect x="8" y="32" width="28" height="4" fill="#e6dcb8"/>
+    <rect x="12" y="36" width="20" height="4" fill="#e6dcb8"/>
+    <rect x="16" y="16" width="12" height="12" fill="#101829"/><rect x="19" y="19" width="6" height="6" fill="#fff6d6"/>
+  </g>
+
+  <rect x="24" y="116" width="712" height="616" rx="10" fill="#1e2b45"/>
+  <g clip-path="url(#map-clip)">
+    <rect x="28" y="120" width="704" height="608" fill="url(#grass-tile)"/>
+    <g fill="#f5ffe0" opacity="0.82" class="pixel cloud-drift" aria-hidden="true">
+      <rect x="424" y="138" width="44" height="8"/><rect x="434" y="130" width="24" height="8"/><rect x="468" y="142" width="16" height="4"/>
+      <rect x="218" y="148" width="32" height="6"/><rect x="226" y="142" width="16" height="6"/>
+    </g>
+
+    <g class="pixel">
+      <path d="M28 600 H214 V624 H352 V648 H508 V672 H732 V728 H28 Z" fill="#c79e65"/>
+      <path d="M28 608 H208 V632 H346 V656 H502 V680 H732 V728 H28 Z" fill="#24729e"/>
+      <path d="M28 614 H202 V638 H340 V662 H496 V686 H732 V728 H28 Z" fill="url(#water-tile)"/>
+      <rect x="34" y="614" width="44" height="3" fill="#aef4f7"/><rect x="160" y="614" width="36" height="3" fill="#aef4f7"/>
+      <rect x="224" y="638" width="44" height="3" fill="#aef4f7"/><rect x="364" y="662" width="48" height="3" fill="#aef4f7"/>
+      <rect x="520" y="686" width="52" height="3" fill="#aef4f7"/><rect x="620" y="686" width="52" height="3" fill="#aef4f7"/>
+    </g>
+    <path class="water-glint pixel" d="M56 640 h34 m96 16 h28 m150 18 h38 m140 22 h36" stroke="#d9ffff" stroke-width="3" stroke-linecap="square" aria-hidden="true"/>
+    <g fill="none" stroke="#d9ffff" stroke-width="2.5" aria-hidden="true">
+      <circle class="river-bubble" cx="84" cy="664" r="4"/>
+      <circle class="river-bubble" cx="292" cy="682" r="3.5" style="animation-delay:-1.8s"/>
+      <circle class="river-bubble" cx="468" cy="700" r="4.5" style="animation-delay:-3.1s"/>
+    </g>
+
+    <g class="pixel">
+      <use href="#t0043" transform="translate(72 476)"/>
+      <use href="#t0043" transform="translate(100 232)"/>
+      <use href="#t0043" transform="translate(100 261)"/>
+      <use href="#t0043" transform="translate(100 290)"/>
+      <use href="#t0043" transform="translate(100 319)"/>
+      <use href="#t0043" transform="translate(100 348)"/>
+      <use href="#t0043" transform="translate(102 476)"/>
+      <use href="#t0043" transform="translate(130 348)"/>
+      <use href="#t0043" transform="translate(131 476)"/>
+      <use href="#t0043" transform="translate(160 348)"/>
+      <use href="#t0043" transform="translate(161 476)"/>
+      <use href="#t0043" transform="translate(190 348)"/>
+      <use href="#t0043" transform="translate(190 476)"/>
+      <use href="#t0043" transform="translate(220 348)"/>
+      <use href="#t0043" transform="translate(220 380)"/>
+      <use href="#t0043" transform="translate(220 412)"/>
+      <use href="#t0043" transform="translate(220 444)"/>
+      <use href="#t0043" transform="translate(220 476)"/>
+      <use href="#t0043" transform="translate(252 348)"/>
+      <use href="#t0043" transform="translate(284 348)"/>
+      <use href="#t0043" transform="translate(316 348)"/>
+      <use href="#t0043" transform="translate(326 208)"/>
+      <use href="#t0043" transform="translate(326 230)"/>
+      <use href="#t0043" transform="translate(326 252)"/>
+      <use href="#t0043" transform="translate(348 252)"/>
+      <use href="#t0043" transform="translate(348 284)"/>
+      <use href="#t0043" transform="translate(348 316)"/>
+      <use href="#t0043" transform="translate(348 348)"/>
+      <use href="#t0043" transform="translate(380 252)"/>
+      <use href="#t0043" transform="translate(412 252)"/>
+      <use href="#t0043" transform="translate(444 252)"/>
+      <use href="#t0043" transform="translate(476 252)"/>
+      <use href="#t0043" transform="translate(508 252)"/>
+      <use href="#t0043" transform="translate(508 284)"/>
+      <use href="#t0043" transform="translate(508 316)"/>
+      <use href="#t0043" transform="translate(508 348)"/>
+      <use href="#t0043" transform="translate(535 348)"/>
+      <use href="#t0043" transform="translate(562 348)"/>
+      <use href="#t0043" transform="translate(589 348)"/>
+      <use href="#t0043" transform="translate(616 348)"/>
+      <path class="route-thread" d="M88 492 H236 V364 H364 V268 H524 V364 H632" fill="none" stroke="#fff0b8" stroke-width="2.5" stroke-dasharray="4 12" opacity="0.65"/>
+    </g>
+
+<rect x="34" y="254" width="132" height="5" fill="#4f913d" opacity="0.55"/>
+<use href="#t0052" transform="translate(36 158) scale(1)"/>
+<use href="#t0055" transform="translate(68 158) scale(1)"/>
+<use href="#t0053" transform="translate(100 158) scale(1)"/>
+<use href="#t0054" transform="translate(132 158) scale(1)"/>
+<use href="#t0064" transform="translate(36 190) scale(1)"/>
+<use href="#t0065" transform="translate(68 190) scale(1)"/>
+<use href="#t0067" transform="translate(100 190) scale(1)"/>
+<use href="#t0066" transform="translate(132 190) scale(1)"/>
+<use href="#t0076" transform="translate(36 222) scale(1)"/>
+<use href="#t0088" transform="translate(68 222) scale(1)"/>
+<use href="#t0089" transform="translate(100 222) scale(1)"/>
+<use href="#t0079" transform="translate(132 222) scale(1)"/>
+    <use href="#t0083" transform="translate(194 196) scale(0.9375)"/>
+    <use href="#t0002" transform="translate(196 232) scale(0.875)"/>
+
+<rect x="260" y="222" width="132" height="5" fill="#4f913d" opacity="0.55"/>
+<use href="#t0048" transform="translate(262 126) scale(1)"/>
+<use href="#t0051" transform="translate(294 126) scale(1)"/>
+<use href="#t0049" transform="translate(326 126) scale(1)"/>
+<use href="#t0050" transform="translate(358 126) scale(1)"/>
+<use href="#t0060" transform="translate(262 158) scale(1)"/>
+<use href="#t0061" transform="translate(294 158) scale(1)"/>
+<use href="#t0063" transform="translate(326 158) scale(1)"/>
+<use href="#t0062" transform="translate(358 158) scale(1)"/>
+<use href="#t0072" transform="translate(262 190) scale(1)"/>
+<use href="#t0084" transform="translate(294 190) scale(1)"/>
+<use href="#t0085" transform="translate(326 190) scale(1)"/>
+<use href="#t0075" transform="translate(358 190) scale(1)"/>
+    <g class="pixel" aria-hidden="true"><use href="#t0080" transform="translate(424 200) scale(0.8125)"/>
+<use href="#t0081" transform="translate(450 200) scale(0.8125)"/>
+</g>
+
+    <g aria-hidden="true"><g transform="translate(478 124) scale(1.062)"><g class="tree-wave"><use href="#tree-pine"/></g></g>
+<g transform="translate(514 122) scale(1.062)"><g class="tree-wave"><use href="#tree-autumn"/></g></g>
+<g transform="translate(550 124) scale(1.062)"><g class="tree-wave"><use href="#tree-pine"/></g></g>
+<g transform="translate(586 122) scale(1.062)"><g class="tree-wave"><use href="#tree-autumn"/></g></g>
+<g transform="translate(622 124) scale(1.062)"><g class="tree-wave"><use href="#tree-pine"/></g></g>
+<g transform="translate(658 122) scale(1.062)"><g class="tree-wave"><use href="#tree-autumn"/></g></g>
+<g transform="translate(486 184) scale(1.062)"><g class="tree-wave late"><use href="#tree-autumn"/></g></g>
+<g transform="translate(596 170) scale(1.062)"><g class="tree-wave late"><use href="#tree-pine"/></g></g>
+<g transform="translate(678 174) scale(1.062)"><g class="tree-wave"><use href="#tree-pine"/></g></g>
+<use href="#t0017" transform="translate(614 214) scale(0.875)"/>
+<use href="#t0029" transform="translate(486 216) scale(0.9375)"/>
+</g>
+    <g transform="translate(516 196)" class="pixel">
+      <rect x="0" y="0" width="48" height="34" fill="#1e2b45" stroke="#ffe9a3" stroke-width="3"/>
+      <rect x="4" y="4" width="40" height="26" fill="#3da8b8"/>
+      <rect x="8" y="11" width="9" height="6" fill="#ffe170"/><rect x="20" y="8" width="8" height="9" fill="#f16d5d"/><rect x="31" y="14" width="8" height="6" fill="#8be071"/>
+      <rect x="17" y="34" width="14" height="5" fill="#1e2b45"/>
+    </g>
+
+    <g class="pixel" aria-hidden="true">
+      <rect x="84" y="615" width="9" height="24" fill="#2d1e2f"/><rect x="86" y="615" width="5" height="22" fill="#7a4c32"/>
+      <rect x="156" y="615" width="9" height="24" fill="#2d1e2f"/><rect x="158" y="615" width="5" height="22" fill="#7a4c32"/>
+      <use href="#t0072" transform="translate(68 588) scale(0.8438)"/>
+<use href="#t0073" transform="translate(95 588) scale(0.8438)"/>
+<use href="#t0073" transform="translate(122 588) scale(0.8438)"/>
+<use href="#t0075" transform="translate(149 588) scale(0.8438)"/>
+    </g>
+            <rect x="336" y="656" width="16" height="16" fill="#f2d16d" stroke="#75543e" stroke-width="3" aria-hidden="true"/>
+    <rect x="341" y="661" width="6" height="6" fill="#fff1b8" aria-hidden="true"/>
+
+<rect x="514" y="602" width="196" height="5" fill="#4f913d" opacity="0.55"/>
+<use href="#t0025" transform="translate(580 538)"/>
+<use href="#t0025" transform="translate(612 538)"/>
+<use href="#t0025" transform="translate(580 570)"/>
+<use href="#t0025" transform="translate(612 570)"/>
+<use href="#t0102" transform="translate(548 442) scale(1)"/>
+<use href="#t0102" transform="translate(644 442) scale(1)"/>
+<use href="#t0126" transform="translate(548 474) scale(1)"/>
+<use href="#t0103" transform="translate(580 474) scale(1)"/>
+<use href="#t0102" transform="translate(612 474) scale(1)"/>
+<use href="#t0126" transform="translate(644 474) scale(1)"/>
+<use href="#t0096" transform="translate(516 506) scale(1)"/>
+<use href="#t0126" transform="translate(548 506) scale(1)"/>
+<use href="#t0121" transform="translate(580 506) scale(1)"/>
+<use href="#t0121" transform="translate(612 506) scale(1)"/>
+<use href="#t0126" transform="translate(644 506) scale(1)"/>
+<use href="#t0098" transform="translate(676 506) scale(1)"/>
+<use href="#t0120" transform="translate(516 538) scale(1)"/>
+<use href="#t0126" transform="translate(548 538) scale(1)"/>
+<use href="#t0111" transform="translate(580 538) scale(1)"/>
+<use href="#t0112" transform="translate(612 538) scale(1)"/>
+<use href="#t0126" transform="translate(644 538) scale(1)"/>
+<use href="#t0122" transform="translate(676 538) scale(1)"/>
+<use href="#t0076" transform="translate(516 570) scale(1)"/>
+<use href="#t0126" transform="translate(548 570) scale(1)"/>
+<use href="#t0123" transform="translate(580 570) scale(1)"/>
+<use href="#t0124" transform="translate(612 570) scale(1)"/>
+<use href="#t0126" transform="translate(644 570) scale(1)"/>
+<use href="#t0079" transform="translate(676 570) scale(1)"/>
+<rect x="548" y="474" width="32" height="128" fill="none" stroke="#3f2631" stroke-width="3"/>
+<rect x="644" y="474" width="32" height="128" fill="none" stroke="#3f2631" stroke-width="3"/>
+
+    <use href="#c0006" transform="translate(286 524)"/>
+<use href="#c0007" transform="translate(318 524)"/>
+<use href="#c0010" transform="translate(350 524)"/>
+<use href="#c0018" transform="translate(286 556)"/>
+<use href="#c0073" transform="translate(318 556)"/>
+<use href="#c0020" transform="translate(350 556)"/>
+<use href="#c0030" transform="translate(286 588)"/>
+<use href="#c0031" transform="translate(318 588)"/>
+<use href="#c0032" transform="translate(350 588)"/>
+<use href="#c0058" transform="translate(318 588)"/>
+<rect x="284" y="622" width="100" height="5" fill="#4f913d" opacity="0.55"/>
+<g class="pixel" stroke="#1e2a42" stroke-width="3">
+      <g><circle cx="108" cy="492" r="8" fill="#fff5cf"/><circle cx="108" cy="492" r="3.5" fill="#ee6756"/></g>
+      <g><circle cx="236" cy="364" r="8" fill="#fff5cf"/><circle cx="236" cy="364" r="3.5" fill="#ee6756"/></g>
+      <g><circle cx="364" cy="268" r="8" fill="#fff5cf"/><circle cx="364" cy="268" r="3.5" fill="#ee6756"/></g>
+      <g><circle cx="524" cy="268" r="8" fill="#fff5cf"/><circle cx="524" cy="268" r="3.5" fill="#ee6756"/></g>
+      <g><circle cx="524" cy="364" r="8" fill="#fff5cf"/><circle cx="524" cy="364" r="3.5" fill="#ee6756"/></g>
+      <g><circle cx="632" cy="364" r="8" fill="#fff5cf"/><circle cx="632" cy="364" r="3.5" fill="#ee6756"/></g>
+    </g>
+
+    <g transform="translate(310 300)">
+      <g class="grass"><use href="#t0002" transform="scale(0.875)"/></g>
+      <g class="grass late" transform="translate(28 4) scale(0.875)"><use href="#t0002"/></g>
+      <g class="grass" transform="translate(56 -2) scale(0.875)"><use href="#t0002"/></g>
+      <g class="grass late" transform="translate(84 4) scale(0.875)"><use href="#t0002"/></g>
+    </g>
+    <use href="#t0002" transform="translate(268 440) scale(0.875)"/>
+    <use href="#t0002" transform="translate(392 486) scale(0.875)"/>
+    <use href="#t0002" transform="translate(456 546) scale(0.875)"/>
+
+<g transform="translate(312 388) scale(0.9375)" aria-label="Charmander pixel-art sprite"><g class="bob"><use href="#pk-charmander"/></g><title>Charmander in the connected overworld</title></g>
+<g transform="translate(356 416) scale(0.9375)" aria-label="Charmeleon pixel-art sprite"><g class="bob late"><use href="#pk-charmeleon"/></g><title>Charmeleon in the connected overworld</title></g>
+    <ellipse class="encounter-ring" cx="352" cy="442" rx="34" ry="10" fill="none" stroke="#ffe57d" stroke-width="3" stroke-dasharray="6 5" aria-hidden="true"/>
+    <g class="encounter-spark pixel" fill="#ffe57d" aria-hidden="true">
+      <rect x="302" y="392" width="4" height="10"/><rect x="299" y="395" width="10" height="4"/>
+      <rect x="406" y="378" width="4" height="8"/><rect x="404" y="380" width="8" height="4"/>
+      <rect x="434" y="456" width="4" height="8"/><rect x="432" y="458" width="8" height="4"/>
+    </g>
+<g transform="translate(96 622) scale(0.8438)" aria-label="Squirtle pixel-art sprite"><g class="bob late"><use href="#pk-squirtle"/></g><title>Squirtle in the connected overworld</title></g>
+<g transform="translate(214 640) scale(0.9062)" aria-label="Wartortle pixel-art sprite"><g class="bob mid"><use href="#pk-wartortle"/></g><title>Wartortle in the connected overworld</title></g>
+    <g transform="translate(652 186)"><g class="pikachu-patrol"><g transform="translate(0 0) scale(0.8125)" aria-label="Pikachu pixel-art sprite"><g class="bob"><use href="#pk-pikachu"/></g><title>Pikachu in the connected overworld</title></g></g></g>
+<g transform="translate(400 424) scale(0.8125)" aria-label="Venusaur pixel-art sprite"><g class="bob late"><use href="#pk-venusaur"/></g><title>Venusaur in the connected overworld</title></g>
+    <g transform="translate(602 326)"><g class="wing-beat"><g transform="translate(0 0) scale(0.9062)" aria-label="Charizard pixel-art sprite"><g class="bob"><use href="#pk-charizard"/></g><title>Charizard in the connected overworld</title></g></g></g>
+
+    <g transform="translate(40 130)"><rect width="196" height="26" rx="4" fill="#1e2b45" stroke="#f5cb59" stroke-width="2"/><text x="10" y="17" fill="#fff6d6" font-size="12.5" font-weight="700" letter-spacing="0.4">ONE MAP • SIX REGIONS</text></g>
+    <g transform="translate(46 262)"><rect width="140" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">PIXEL TOWN</text><text x="10" y="31" class="banner-sub" font-size="9.5">UI • DESIGN SYSTEMS</text></g>
+    <g transform="translate(272 224)"><rect width="152" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">DEV DISTRICT</text><text x="10" y="31" class="banner-sub" font-size="9.5">5+ YEARS • JAVASCRIPT</text></g>
+    <g transform="translate(546 246)"><rect width="166" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">CANVAS GROVE</text><text x="10" y="31" class="banner-sub" font-size="9.5">PIXI • THREE • CANVAS</text></g>
+    <g transform="translate(268 478)"><rect width="136" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">AI / ML</text><text x="10" y="31" class="banner-sub" font-size="9.5">AGENTS • TOOLING</text></g>
+    <g transform="translate(44 404)"><rect width="146" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">API RIVER</text><text x="10" y="31" class="banner-sub" font-size="9.5">NODE • REST • DATA</text></g>
+    <g transform="translate(152 454)"><rect width="100" height="22" rx="4" fill="#1e2b45" stroke="#ffe9a3" stroke-width="2"/><text x="10" y="15" fill="#fff6d6" font-size="11" font-weight="700" letter-spacing="0.4">ROUTE START</text></g>
+    <g transform="translate(534 606)"><rect width="152" height="38" rx="5" class="banner-bg"/><text x="10" y="17" class="banner-title" font-size="14">KERNEL PASS</text><text x="10" y="31" class="banner-sub" font-size="9.5">XV6 • EMBEDDED • A*</text></g>
+    <g transform="translate(92 464)" aria-hidden="true">
+      <g class="trainer-walk pixel">
+        <rect x="4" y="34" width="24" height="4" fill="#6b4a2e" opacity="0.45"/>
+        <rect x="6" y="0" width="20" height="4" fill="#1e2436"/>
+        <rect x="4" y="4" width="24" height="6" fill="#e64e42"/>
+        <rect x="10" y="4" width="12" height="4" fill="#ffffff"/>
+        <rect x="4" y="8" width="24" height="2" fill="#b83228"/>
+        <rect x="8" y="10" width="16" height="10" fill="#f7c89c"/>
+        <rect x="10" y="13" width="3" height="3" fill="#1e2436"/><rect x="19" y="13" width="3" height="3" fill="#1e2436"/>
+        <rect x="6" y="20" width="20" height="10" fill="#2d6ea3"/>
+        <rect x="12" y="20" width="8" height="10" fill="#ffffff"/>
+        <rect x="4" y="20" width="4" height="8" fill="#e64e42"/><rect x="24" y="20" width="4" height="8" fill="#e64e42"/>
+        <g class="gait-left"><rect x="8" y="30" width="6" height="6" fill="#26334c"/><rect x="7" y="34" width="7" height="3" fill="#e64e42"/></g>
+        <g class="gait-right"><rect x="18" y="30" width="6" height="6" fill="#26334c"/><rect x="18" y="34" width="7" height="3" fill="#e64e42"/></g>
+      </g>
+    </g>
+
+  </g>
+  <rect x="28" y="120" width="704" height="608" rx="8" fill="none" stroke="#1e2b45" stroke-width="5"/>
+
+  <rect x="28" y="744" width="704" height="164" rx="8" class="panel"/>
+  <rect x="30" y="746" width="700" height="36" rx="6" fill="#f5ce5b"/>
+  <line x1="28" y1="782" x2="732" y2="782" stroke="#202d47" stroke-width="4"/>
+  <text x="46" y="771" fill="#18243a" font-size="19" font-weight="900" letter-spacing="1">TRAINER CARD</text>
+  <text x="712" y="770" fill="#18243a" font-size="12.5" font-weight="700" text-anchor="end">PROFILE SAVE • PUBLIC FACTS</text>
+  <line x1="448" y1="792" x2="448" y2="898" stroke="#202d47" stroke-width="3" stroke-dasharray="4 5"/>
+  <text x="46" y="846" fill="#18243a" font-size="22" font-weight="900" letter-spacing="0.4">MOHAMMAD MASSOUD SALEM</text>
+  <text x="46" y="882" fill="#243352" font-size="16.5" font-weight="700">Senior Software Engineer</text>
+  <text x="468" y="805" fill="#202d47" font-size="13" font-weight="900" letter-spacing="1.2">PARTY</text>
+  <g transform="translate(468 810)"><g transform="scale(0.25)"><g class="bob late"><use href="#pk-venusaur"/></g></g><text x="38" y="18" fill="#18243a" font-size="14" font-weight="900" letter-spacing="0.5">VENUSAUR</text><rect x="148" y="10" width="84" height="7" rx="3" fill="#d9cca3" stroke="#202d47" stroke-width="1.5"/><rect x="149.5" y="11.5" width="76" height="4" rx="2" fill="#4dbd64"/></g>
+  <g transform="translate(468 841)"><g transform="scale(0.25)"><g class="bob"><use href="#pk-charizard"/></g></g><text x="38" y="18" fill="#18243a" font-size="14" font-weight="900" letter-spacing="0.5">CHARIZARD</text><rect x="148" y="10" width="84" height="7" rx="3" fill="#d9cca3" stroke="#202d47" stroke-width="1.5"/><rect x="149.5" y="11.5" width="80" height="4" rx="2" fill="#f07829"/></g>
+  <g transform="translate(470 872)"><g transform="scale(0.5)"><g class="bob mid"><use href="#pk-pikachu"/></g></g><text x="36" y="18" fill="#18243a" font-size="14" font-weight="900" letter-spacing="0.5">PIKACHU</text><rect x="146" y="10" width="84" height="7" rx="3" fill="#d9cca3" stroke="#202d47" stroke-width="1.5"/><rect x="147.5" y="11.5" width="72" height="4" rx="2" fill="#f5c22c"/></g>
+
+  <rect x="28" y="920" width="704" height="84" rx="8" class="panel"/>
+  <rect x="42" y="931" width="120" height="23" rx="4" fill="#e86454" stroke="#202d47" stroke-width="2"/>
+  <text x="54" y="947" fill="#fff8df" font-size="12.5" font-weight="900" letter-spacing="1">FIELD NOTE</text>
+  <text x="48" y="976" fill="#18243a" font-size="16.5" font-weight="700">“The fun part is the route: front end, back end,</text>
+  <text x="48" y="995" fill="#18243a" font-size="16.5" font-weight="700">and the wonderfully weird things in between.”</text>
+  <path class="arrow-bounce" d="M698 980 h14 l-7 10 z" fill="#202d47"/>
+
+  <rect x="28" y="1016" width="704" height="70" rx="6" fill="#1e2b45" stroke="#f5cb59" stroke-width="3"/>
+  <text x="44" y="1038" fill="#f7d665" font-size="14.5" font-weight="900" letter-spacing="1">QUEST LOG</text>
+  <text x="712" y="1037" fill="#92e6d5" font-size="11" font-weight="700" text-anchor="end">NO SCRIPT • NO FLASH • NO PLAY</text>
+  <text x="44" y="1058" fill="#fff6d6" font-size="13.5" font-weight="700">MAIN  •  5+ years professional development</text>
+  <text x="44" y="1077" fill="#b7ebd0" font-size="13" font-weight="700">SIDE  •  APIs, browser games, embedded, kernels &amp; algorithms</text>
+</svg>
